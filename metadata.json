@@ -1,0 +1,6 @@
+{
+  "name": "Ujima SACCO Micro-Lending Console",
+  "description": "An ethical AI micro-credit management platform for formal and informal traders featuring seasonal harvest calendars, bias-free human-in-the-loop scoring, and USSD financial literacy simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
